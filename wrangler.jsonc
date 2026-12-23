@@ -7,7 +7,9 @@
     "directory": "out",
     "not_found_handling": "404-page",
   },
-  // Adresse de test ; à couper (false) une fois le domaine attaché.
-  "workers_dev": true,
+  "routes": [
+    { "pattern": "www.margaux.love", "custom_domain": true },
+  ],
+  "workers_dev": false,
   "preview_urls": false,
 }
