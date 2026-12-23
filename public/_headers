@@ -1,0 +1,3 @@
+# L'adresse de test workers.dev ne doit pas être indexée ; un domaine attaché n'est pas concerné.
+https://:worker.:subdomain.workers.dev/*
+  X-Robots-Tag: noindex

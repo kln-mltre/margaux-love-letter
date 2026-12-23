@@ -1,0 +1,13 @@
+// Site statique servi par Cloudflare (Workers Static Assets). Construire avant
+// de déployer : npm run build, puis wrangler deploy.
+{
+  "name": "margaux-love-letter",
+  "compatibility_date": "2026-10-01",
+  "assets": {
+    "directory": "out",
+    "not_found_handling": "404-page",
+  },
+  // Adresse de test ; à couper (false) une fois le domaine attaché.
+  "workers_dev": true,
+  "preview_urls": false,
+}

@@ -1,7 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Export statique : Cloudflare sert le dossier out/ sans serveur Next.
+  output: "export",
 };
 
 export default nextConfig;
